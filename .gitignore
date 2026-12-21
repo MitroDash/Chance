@@ -1,0 +1,16 @@
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.app
+*.appex
+*.dSYM/
+*.mobileprovision
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
