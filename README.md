@@ -44,6 +44,10 @@ The [classic ball](https://www.museumofplay.org/toys/magic-8-ball/) and [8-gund]
 
 Для установки откройте `Zhrebi.xcodeproj` на Mac в Xcode 26 или новее, выберите схему **Zhrebi**, а для физического iPhone — одну и ту же команду подписи для **Zhrebi** и **ZhrebiWidgets**. В настройках проекта **Debug** и **Release** замените `org.example.chance` в параметре `CHANCE_BUNDLE_ID` на свой уникальный идентификатор. Идентификатор виджета и общая группа для настройки языка обновятся автоматически. Запустите приложение на iPhone, затем добавьте виджеты **Chance** с домашнего экрана. Готового установщика в репозитории нет.
 
+## Privacy and terms / Конфиденциальность и условия
+
+[Privacy Policy / Политика конфиденциальности](PRIVACY.md) · [Terms of Use / Условия использования](TERMS.md)
+
 ## License
 
 [MIT](LICENSE)
