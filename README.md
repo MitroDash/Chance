@@ -7,6 +7,14 @@ A small, offline iPhone app for leaving a decision to chance. Flip a coin, roll 
 - All four modes choose results on the device and cap consecutive identical results at three. Widgets try to clear the display after about 15 seconds; WidgetKit controls the actual refresh time.
 - No account, network calls, ads, purchases or betting. The ball is for fun; its positive and negative replies are not equally numerous.
 
+## App screenshots / Скриншоты
+
+<img src="docs/screenshots/chance-coin.jpg" alt="Chance coin screen / Монетка в Chance" width="220">
+<img src="docs/screenshots/chance-die.jpg" alt="Chance die showing six / Кубик: выпала шестёрка" width="220">
+<img src="docs/screenshots/chance-wheel.jpg" alt="Chance Yes/No wheel / Рулетка «Да/Нет»" width="220">
+
+Captured in the iPhone Simulator. / Снято в симуляторе iPhone.
+
 ## Run on iPhone
 
 This repository contains the source code, not a ready-to-install App Store app.
